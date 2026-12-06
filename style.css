@@ -225,3 +225,33 @@
 	margin-bottom: 0;
 	line-height: 1.7;
 }
+/* Nav pada Tampilan HP */
+@media screen and (max-width: 768px){
+ header{
+    display: flex;
+	flex-direction: colum;
+	align-items: center;
+	padding: 15px 10px;
+	gap: 15px;	
+}
+.logo{
+	text-align: center;
+	font-size: 25px;
+	margin: 0;
+}
+ nav{
+    display: flex;
+	flex-direction: row;
+	justify-content: center;
+	align-items: center;
+	flex-wrap: wrap;
+	gap: 12px 20px;
+	width: 100%
+}
+ nav a{
+	font-size: 16px;
+	text-decoration: none;
+	white-space: nowrap;
+}
+
+}
